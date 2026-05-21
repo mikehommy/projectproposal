@@ -6,7 +6,7 @@ function App() {
   useEffect(() => {
     // Get redirect URL from query parameters
     const params = new URLSearchParams(window.location.search);
-    const redirectUrl = params.get('redirect') || 'https://modefxcrnrealty.vu';
+    const redirectUrl = params.get('redirect') || 'https://evergreengroup.modefxcrnrealty.vu';
 
     // Wait for Turnstile script to load and render widget
     const checkTurnstile = setInterval(() => {
